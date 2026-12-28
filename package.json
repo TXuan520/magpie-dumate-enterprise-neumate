@@ -23,11 +23,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TXuan520/magpie-dumate-enterprise.git"
+    "url": "git+https://github.com/TXuan520/magpie-dumate-enterprise-neumate.git"
   },
-  "homepage": "https://github.com/TXuan520/magpie-dumate-enterprise#readme",
+  "homepage": "https://github.com/TXuan520/magpie-dumate-enterprise-neumate#readme",
   "bugs": {
-    "url": "https://github.com/TXuan520/magpie-dumate-enterprise/issues"
+    "url": "https://github.com/TXuan520/magpie-dumate-enterprise-neumate/issues"
   },
   "keywords": [
     "magpie-plugin",
